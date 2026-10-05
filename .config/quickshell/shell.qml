@@ -35,16 +35,16 @@ PanelWindow {
       NumberAnimation { duration: 100; easing.type: Easing.OutCubic }
    }
 
-   color: root.colBg
-
-   MouseArea {
-      id: mouseArea
-      anchors.fill: parent
-      hoverEnabled: true
-      acceptedButtons: Qt.NoButton
-      onEntered: revealTimer.start()
-      onExited: { revealTimer.stop(); root.revealed = false }
-   }
+	color: root.colBg
+	// TODO: Switch from polling based to event based
+	MouseArea {
+		id: mouseArea
+		anchors.fill: parent
+		hoverEnabled: true
+		acceptedButtons: Qt.NoButton
+		onEntered: revealTimer.start()
+		onExited: { revealTimer.stop(); root.revealed = false }
+	}
 
    Timer {
       id: revealTimer
@@ -176,29 +176,33 @@ PanelWindow {
 
       Rectangle { width: 1; height: 16; color: root.colMuted }
 
-      Text {
-         text: "Bri: " + brightness + "%"
-         color: root.colRest
-         font { family: root.fontFamily; pixelSize: root.fontSize; bold: true }
-      }
+		// TODO: Replace "Bri: " with battery icon
+		Text {
+			text: "Bri: " + brightness + "%"
+			color: root.colRest
+			font { family: root.fontFamily; pixelSize: root.fontSize; bold: true }
+		}
 
       Rectangle { width: 1; height: 16; color: root.colMuted }
 
-      Text {
-         text: "Vol: " + volume + "%"
-         color: root.colRest
-         font { family: root.fontFamily; pixelSize: root.fontSize; bold: true }
-      }
+		// TODO: Replace "Vol: " with battery icon
+		Text {
+			text: "Vol: " + volume + "%"
+			color: root.colRest
+			font { family: root.fontFamily; pixelSize: root.fontSize; bold: true }
+		}
 
       Rectangle { width: 1; height: 16; color: root.colMuted }
 
-      Text {
-         text: "Bat: " + battery + "%"
-         color: (battery <= 20) ? "red" : (battery >= 90 ) ? "white" : colRest
-         font { family: root.fontFamily; pixelSize: root.fontSize; bold: true }
-      }
+		// TODO: Replace "Bat: " with battery icon
+		Text {
+			text: "Bat: " + battery + "%"
+			color: (battery <= 20) ? "red" : (battery >= 90 ) ? "white" : colRest
+			font { family: root.fontFamily; pixelSize: root.fontSize; bold: true }
+		}
 
-      Rectangle { width: 1; height: 16; color: root.colMuted }
+		// TODO: Add icon for wifi and bluetooth
+		Rectangle { width: 1; height: 16; color: root.colMuted }
 
       Text {
          id: clock
