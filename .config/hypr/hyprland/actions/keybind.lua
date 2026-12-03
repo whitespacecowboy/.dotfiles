@@ -6,7 +6,6 @@ local menu = "rofi -show drun"
 local terminal = "ghostty"
 local SCRIPT_PATH="$HOME/.config/shell/scripts/"
 
-
 hl.bind(
 	mainMod .. " + return",
 	hl.dsp.exec_cmd(terminal)
@@ -217,7 +216,7 @@ hl.define_submap("resize", function()
 end)
 
 hl.bind(
-	mainMod .. " + U",
+	"Super_L",
 	hl.dsp.submap("utility"),
 	{ submap_universal = true}
 )
