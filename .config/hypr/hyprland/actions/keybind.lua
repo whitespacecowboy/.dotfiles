@@ -284,6 +284,12 @@ hl.define_submap("audio", function()
 	)
 
 	hl.bind("catchall", hl.dsp.submap("audio"))
+
+	hl.bind(
+		"B",
+		hl.dsp.submap("brightness")
+	)
+
 	hl.bind("I", hl.dsp.submap("reset"))
 end)
 
@@ -302,6 +308,12 @@ hl.define_submap("brightness", function ()
 	)
 
 	hl.bind("catchall", hl.dsp.submap("brightness"))
+
+	hl.bind(
+		"A",
+		hl.dsp.submap("audio")
+	)
+
 	hl.bind("I", hl.dsp.submap("reset"))
 
 end)
