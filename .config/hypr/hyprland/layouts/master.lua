@@ -20,11 +20,11 @@ hl.bind(
 
 hl.bind(
 	mainMod .. " + O",
-	hl.dsp.submap("Orientation"),
+	hl.dsp.submap("orientation"),
 	{ submap_universal = true }
 )
 
-hl.define_submap("Orientation", function ()
+hl.define_submap("orientation", function ()
 	hl.bind("H", hl.dsp.layout("orientationleft"))
 	hl.bind("J", hl.dsp.layout("orientationbottom"))
 	hl.bind("K", hl.dsp.layout("orientationtop"))
@@ -33,6 +33,6 @@ hl.define_submap("Orientation", function ()
 	hl.bind("N", hl.dsp.layout("orientationnext"))
 	hl.bind("SHIFT + N", hl.dsp.layout("orientationprev"))
 
-	hl.bind("catchall", hl.dsp.submap("Orientation"))
+	hl.bind("catchall", hl.dsp.submap("orientation"))
 	hl.bind("I", hl.dsp.submap("reset"))
 end)
