@@ -13,7 +13,8 @@ alias cp='cp -v'
 
 alias v='nvim'
 
-alias f='fzf --bind "enter:become(nvim {})" --preview "bat {} --color=always"'
+alias f='fzf --bind "enter:become(xdg-open {})" --preview "bat {} --color=always"'
+alias fe='fzf --bind "enter:execute(xdg-open {})" --preview "bat {} --color=always"'
 alias sudo='sudo '
 alias py='python'
 alias o='xdg-open'
