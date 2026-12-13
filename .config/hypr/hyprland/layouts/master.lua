@@ -1,9 +1,9 @@
 local mainMod = "MOD1"
 
 hl.config({
-	master = {
-		mfact = 0.5
-	}
+	-- master = {
+	-- 	mfact = 0.5
+	-- }
 })
 
 hl.bind(
