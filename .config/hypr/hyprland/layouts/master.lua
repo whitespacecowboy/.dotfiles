@@ -1,5 +1,3 @@
-local mainMod = "MOD1"
-
 hl.config({
 	-- master = {
 	-- 	mfact = 0.5

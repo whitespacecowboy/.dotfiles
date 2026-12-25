@@ -1,4 +1,4 @@
-local mainMod = "MOD1"
+mainMod = "MOD1"
 local browser = "$BROWSER"
 local fileManager = "yazi"
 local calculator = "numbat"
