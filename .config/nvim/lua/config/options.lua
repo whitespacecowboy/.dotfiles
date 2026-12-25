@@ -51,7 +51,7 @@ vim.o.laststatus = 3
 -- qvim.o.cmdheight = 0
 
 -- Borders
-vim.opt.winborder =
+vim.opt.winborder = "rounded"
 
 -- diagnostics
 vim.diagnostic.config({
