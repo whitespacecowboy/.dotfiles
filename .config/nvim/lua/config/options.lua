@@ -30,7 +30,7 @@ vim.o.splitbelow = true
 -- Removing ~
 vim.opt.fillchars:append { eob = " " }
 
--- vim.o.signcolumn = 'yes'
+vim.o.signcolumn = 'yes'
 
 -- undo across session
 vim.o.undofile = true
