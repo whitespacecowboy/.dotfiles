@@ -1,6 +1,9 @@
 return {
 	{
 		"kristijanhusak/vim-dadbod-ui",
+		keys = {
+			{ "<leader>d", ":DBUI<CR>", desc="open dadbod ui" }
+		},
 		dependencies = {
 			{ "tpope/vim-dadbod" },
 			{ "kristijanhusak/vim-dadbod-completion" },
@@ -13,6 +16,6 @@ return {
 				}
 			}
 		end,
-		vim.api.nvim_set_keymap('n', '<leader>d', ':DBUI<CR>', { noremap = true, silent = true })
+		-- vim.api.nvim_set_keymap('n', '<leader>d', ':DBUI<CR>', { noremap = true, silent = true })
 	},
 }
