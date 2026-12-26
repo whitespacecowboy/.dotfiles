@@ -1,19 +1,18 @@
 #!/usr/bin/env sh
 
 plug() {
-	# timer=$(($(date +%s%N)/1000000))
-	if [ ! -e ~/.config/zsh/plugins/$2 ]; then
-		git clone $1 ~/.config/zsh/plugins/${1:t:s/.git//}
-	fi
-	source ~/.config/zsh/plugins/"$2"
-	# now=$(($(date +%s%N)/1000000))
-	# elapsed=$(($now-$timer))
-	# echo $elapsed":" $2
+   local url=$1
+   local store_dir=$2
+   local plugin_dir=~/.config/zsh/plugins
+   if [ ! -e "$plugin_dir/$store_dir" ]; then
+      git clone "$url" "$plugin_dir/${url:t:s/.git//}"
+   fi
+   source "$plugin_dir/$store_dir"
 }
 
 git_branch() {
-	gitbranch=$(git branch --show-current 2>/dev/null)
-	if [ ! $gitbranch = "" ]; then
+	local gitbranch=$(git branch --show-current 2>/dev/null)
+	if [ ! "$gitbranch" = "" ]; then
 		echo "%F{048}${gitbranch}%f "
 	fi
 }
@@ -37,10 +36,23 @@ hman() {
 	man --html=$BROWSER ${@:1:$}
 }
 
-function y() {
+y() {
 	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
 	command yazi "$@" --cwd-file="$tmp"
 	IFS= read -r -d '' cwd < "$tmp"
 	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
 	command rm -f -- "$tmp"
+}
+
+bak() {
+   local mode=$1
+   local filename=$2
+   echo $mode
+   if [ "$mode" = "c" ]; then
+      cp "$filename" "$filename.bak" 
+   elif [ "$mode" = "m" ]; then
+      mv "$filename" "$filename.bak" 
+   else
+      echo "didn't work"
+   fi
 }
