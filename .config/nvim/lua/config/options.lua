@@ -1,5 +1,4 @@
 local tabsize = 3
-local theme = "moonfly"
 
 -- Relative line number
 vim.o.number = true
@@ -20,9 +19,6 @@ vim.o.clipboard = "unnamedplus"
 -- search settings
 vim.o.ignorecase = true
 vim.o.smartcase = true
-
--- colorscheme
-vim.cmd.colorscheme(theme)
 
 -- split window
 vim.o.splitright = true

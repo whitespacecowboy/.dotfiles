@@ -26,12 +26,16 @@ return {
    },
 
    {
-      "bluz71/vim-moonfly-colors",
-      name = "moonfly",
-      lazy = false,
+      "catppuccin/nvim",
       priority = 1000,
-      config = function()
-         vim.g.moonflyTransparent = true
-      end,
+      config = function ()
+         require("catppuccin").setup({
+            transparent_background = true,
+            float = {
+               transparent = true
+            }
+         })
+         vim.cmd.colorscheme("catppuccin")
+      end
    }
 }
