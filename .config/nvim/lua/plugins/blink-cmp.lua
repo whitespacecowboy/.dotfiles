@@ -8,7 +8,11 @@ return {
 	---@type blink.cmp.Config
 
 	opts = {
-		keymap = { preset = 'enter' },
+		keymap = {
+			preset = 'enter',
+         ['<C-f>'] = { 'snippet_forward' },
+         ['<C-d>'] = { 'snippet_backward' }
+		},
 
 		appearance = {
 			nerd_font_variant = 'mono'
