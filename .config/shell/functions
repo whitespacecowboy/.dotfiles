@@ -56,3 +56,8 @@ bak() {
       echo "didn't work"
    fi
 }
+
+why() {
+   local pkg=$1
+   pacman -Qi $(pacman -Qoq ${pkg})
+}
