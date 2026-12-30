@@ -1,60 +1,62 @@
 local tabsize = 3
 
 -- Relative line number
-vim.o.number = true
-vim.o.relativenumber = true
+vim.opt.number = true
+vim.opt.relativenumber = true
 
-vim.o.termguicolors = true
+vim.opt.termguicolors = true
 
 -- Tab size
-vim.o.expandtab = true
-vim.o.tabstop = tabsize
-vim.o.shiftwidth = tabsize
-vim.o.softtabstop = tabsize
-vim.o.smartindent = true
+vim.opt.expandtab = true
+vim.opt.tabstop = tabsize
+vim.opt.shiftwidth = tabsize
+vim.opt.softtabstop = tabsize
+vim.opt.smartindent = true
 
 -- Enable clipboard support
-vim.o.clipboard = "unnamedplus"
+vim.opt.clipboard = "unnamedplus"
 
 -- search settings
-vim.o.ignorecase = true
-vim.o.smartcase = true
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
 
 -- split window
-vim.o.splitright = true
-vim.o.splitbelow = true
+vim.opt.splitright = true
+vim.opt.splitbelow = true
 
 -- Removing ~
 vim.opt.fillchars:append { eob = " " }
 
-vim.o.signcolumn = 'yes'
+vim.opt.signcolumn = 'yes'
 
 -- undo across session
-vim.o.undofile = true
+vim.opt.undofile = true
 
 -- Wordwrap
-vim.o.linebreak = true
+vim.opt.linebreak = true
 
 -- Minimum number of lines to keep above and below the cursor
-vim.o.scrolloff = 5
+vim.opt.scrolloff = 5
 
 -- change the cwd inside of the nvim
-vim.o.autochdir = true
+vim.opt.autochdir = true
 
 -- statusline
-vim.o.laststatus = 3
--- vim.o.statusline = "%{repeat('─',winwidth('.'))}" -- Fix statusline showing in horizontal window splits
--- vim.o.showmode = true
--- qvim.o.cmdheight = 0
+vim.opt.laststatus = 3
+-- vim.opt.statusline = "%{repeat('─',winwidth('.'))}" -- Fix statusline showing in horizontal window splits
+-- vim.opt.showmode = true
+
+-- qvim.opt.cmdheight = 0
 
 -- Borders
 vim.opt.winborder = "rounded"
 
 -- diagnostics
 vim.diagnostic.config({
-	virtual_text = true,
-	signs = true,
-	update_in_insert = true,
-	underline = true,
-	severity_sort = true,
+   -- virtual_text = true,
+   virtual_lines = true,
+   signs = true,
+   update_in_insert = true,
+   underline = true,
+   severity_sort = true,
 })
