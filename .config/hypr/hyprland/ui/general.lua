@@ -6,10 +6,12 @@ hl.config({
 
 		col = {
 			active_border = {
-				colors = { "rgb(ffffff)" },
+				colors = { "rgba(707070ff)" },
 				angle = 45
 			},
-			inactive_border = "rgba(595959aa)",
+			inactive_border = {
+            colors =  { "rgba(030303ff)" },
+         }
 		},
 
 		resize_on_border = false,
