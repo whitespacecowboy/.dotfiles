@@ -11,37 +11,37 @@ plug() {
 }
 
 git_branch() {
-	local gitbranch=$(git branch --show-current 2>/dev/null)
-	if [ ! "$gitbranch" = "" ]; then
-		echo "%F{048}${gitbranch}%f "
-	fi
+   local gitbranch=$(git branch --show-current 2>/dev/null)
+   if [ ! "$gitbranch" = "" ]; then
+      echo "%F{048}${gitbranch}%f "
+   fi
 }
 
 cd() {
-    if [[ "$1" =~ ^-[0-9]+$ ]]; then
-        local n=${1#-}
-        local pa=""
-        for ((i=0; i<n; i++)); do
-            pa+="../"
-        done
-		  echo "$pa"
-        builtin cd "$pa"
-    else
-        builtin cd "$@"
-    fi
+   if [[ "$1" =~ ^-[0-9]+$ ]]; then
+      local n=${1#-}
+      local pa=""
+      for ((i=0; i<n; i++)); do
+         pa+="../"
+      done
+      echo "$pa"
+      builtin cd "$pa"
+   else
+      builtin cd "$@"
+   fi
 }
 
 hman() {
-	local default_application_name=$(xdg-settings get default-web-browser)
-	man --html=$BROWSER ${@:1:$}
+   local default_application_name=$(xdg-settings get default-web-browser)
+   man --html=$BROWSER ${@:1:$}
 }
 
 y() {
-	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
-	command yazi "$@" --cwd-file="$tmp"
-	IFS= read -r -d '' cwd < "$tmp"
-	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
-	command rm -f -- "$tmp"
+   local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
+   command yazi "$@" --cwd-file="$tmp"
+   IFS= read -r -d '' cwd < "$tmp"
+   [ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
+   command rm -f -- "$tmp"
 }
 
 bak() {

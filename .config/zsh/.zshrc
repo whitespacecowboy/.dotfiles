@@ -25,11 +25,11 @@ autoload -Uz run-help
 zstyle :compinstall filename "$XDG_CONFIG_HOME/.zshrc"
 zstyle ':completion:*' list-colors ${(s.:.)LS_COLORS}
 zstyle ':fzf-tab:*' use-fzf-default-opts yes
- 
+
 [ -f  "$XDG_CONFIG_HOME/zsh/keymaps" ] &&  source "$XDG_CONFIG_HOME/zsh/keymaps" 
 
 PROMPT='
- %F{red}%~%f $(git_branch)%F{119}%?%f %F{105}%h%f
+%F{red}%~%f $(git_branch)%F{119}%?%f %F{105}%h%f
 %# '
 
 plug https://github.com/zsh-users/zsh-syntax-highlighting.git zsh-syntax-highlighting/zsh-syntax-highlighting.zsh

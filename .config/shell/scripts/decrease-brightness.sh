@@ -4,7 +4,7 @@ cur_bri=$(brightnessctl g)
 max_bri=$(brightnessctl m)
 
 if [ $cur_bri -gt $(( max_bri / 20 )) ]; then
-	brightnessctl set 5%-
+   brightnessctl set 5%-
 fi
 
 cur_bri=$(brightnessctl g)

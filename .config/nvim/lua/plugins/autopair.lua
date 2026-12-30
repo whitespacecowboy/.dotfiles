@@ -1,5 +1,5 @@
 return {
-	'windwp/nvim-autopairs',
-	config = true,
-	opts = {}
+   'windwp/nvim-autopairs',
+   config = true,
+   opts = {}
 }

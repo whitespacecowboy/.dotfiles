@@ -26,9 +26,9 @@ vim.keymap.set('n', 'gs', 's', { noremap = true })
 
 -- Searching on browser
 vim.keymap.set('v', 'gs', function()
-	vim.cmd('normal! "vy')
-	local text = vim.fn.getreg('v')
-	text = text:gsub("%s+", '%%20')
-	vim.fn.jobstart({ 'xdg-open', 'https://www.google.com/search?q=' .. text .. "&udm=14" }, { detach = true })
+   vim.cmd('normal! "vy')
+   local text = vim.fn.getreg('v')
+   text = text:gsub("%s+", '%%20')
+   vim.fn.jobstart({ 'xdg-open', 'https://www.google.com/search?q=' .. text .. "&udm=14" }, { detach = true })
 
 end, { noremap = true, silent = true })
