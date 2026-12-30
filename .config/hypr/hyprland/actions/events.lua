@@ -1,4 +1,4 @@
-function fullscreen(event)
+local fullscreen = function (event)
 	hl.on(event, function(_)
 		local workspace = hl.get_active_workspace()
 		if workspace == nil then return end
