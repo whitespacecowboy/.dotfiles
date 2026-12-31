@@ -1,0 +1,5 @@
+modmap:
+  - remap:
+      Capslock: Esc
+      Esc: Capslock
+      LEFT: RIGHTCTRL
