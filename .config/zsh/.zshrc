@@ -38,3 +38,4 @@ plug https://github.com/Tarrasch/zsh-bd zsh-bd/bd.zsh
 # plug https://github.com/jeffreytse/zsh-vi-mode.git zsh-vi-mode/zsh-vi-mode.plugin.zsh
 
 source <(fzf --zsh)
+source <(xremap --completions zsh)
