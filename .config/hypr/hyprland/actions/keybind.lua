@@ -385,6 +385,11 @@ hl.bind(
    { locked = true, submap_universal = true }
 )
 
+hl.bind(
+   "F9",
+   hl.dsp.exec_cmd("systemctl suspend"),
+   { locked = true, submap_universal = true }
+)
 
 -- hl.bind(
    -- 	"F11",
